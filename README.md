@@ -66,6 +66,6 @@ como programador.
 
 <div align="center">
 
-### 🚀 Sempre aprendendo. Sempre evoluindo.
+###  Sempre aprendendo. Sempre evoluindo.
 
 </div>
