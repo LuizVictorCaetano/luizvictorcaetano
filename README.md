@@ -1,10 +1,10 @@
 #  Seja Bem-Vindo
 
- Desenvolvedor Backend em formação
+Sou estudante do 2º ano do Ensino Médio Técnico em Desenvolvimento de Sistemas, com foco em Python, automação de processos e desenvolvimento de software.
 
- Atualmente estou focado em Python e Django, buscando evoluir
-minhas habilidades para conquistar minha primeira oportunidade
-como estagiário em desenvolvimento backend.
+Tenho conhecimentos em Python, Requests, Playwright, Pandas e OpenPyXL, que venho aplicando em projetos práticos envolvendo consumo de APIs, automação de tarefas web, manipulação de dados e geração de relatórios em Excel.
+
+Também utilizo Git e GitHub para versionamento e publicação dos meus projetos. Tenho interesse em RPA e em desenvolver soluções que tornem processos repetitivos mais eficientes.
 
 ---
 
@@ -31,22 +31,20 @@ como estagiário em desenvolvimento backend.
 ##  Atualmente estudando
 
 -  Python
--  Django
--  PostgreSQL
--  Django REST Framework
+-  Playwright
+-  Openpyxl
+-  Pandas
+-  Requests
 -  Git e GitHub
 -  APIs REST
--  SQL e ORM
-
 ---
 
 ##  Projetos
 
-###  Projetos Django
+###  Projetos RPA
 
 Projetos desenvolvidos durante meus estudos para praticar
-desenvolvimento backend, banco de dados, autenticação,
-CRUD e APIs.
+desenvolvimento de Automações.
 
 ###  Projetos Python
 
