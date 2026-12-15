@@ -1,4 +1,3 @@
-#  Seja Bem-Vindo
 
 Sou estudante do 2º ano do Ensino Médio Técnico em Desenvolvimento de Sistemas, com foco em Python, automação de processos e desenvolvimento de software.
 
